@@ -1,0 +1,28 @@
+# Virtuella miljöer
+venv/
+venv311/
+chattbot_env/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML / Deep learning
+*.h5
+tuner_dir/
+tuner_results/
+untitled_project/
+
+# Dataset (valfritt – kommentera bort om du vill ha dem i Git)
+# *.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Miljövariabler / hemligheter
+.env
